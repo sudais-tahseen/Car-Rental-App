@@ -1,0 +1,258 @@
+<section class="profile-page">
+
+  <div class="page-header">
+    <div>
+      <span class="eyebrow">MY ACCOUNT</span>
+      <h1>Profile Settings</h1>
+      <p>Manage your personal information and account security.</p>
+    </div>
+
+    <a routerLink="/customer-dashboard" class="back-btn">
+      ← Dashboard
+    </a>
+  </div>
+
+
+  <div class="profile-layout">
+
+    <!-- Profile Sidebar -->
+    <aside class="profile-sidebar">
+
+      <div class="avatar">
+        SA
+      </div>
+
+      <h2>Sudais Ahmed</h2>
+      <p>Customer</p>
+
+      <span class="account-status">
+        ● Account Active
+      </span>
+
+      <div class="sidebar-divider"></div>
+
+      <div class="sidebar-info">
+        <span>Email</span>
+        <strong>sudais@example.com</strong>
+      </div>
+
+      <div class="sidebar-info">
+        <span>Member Since</span>
+        <strong>September 2026</strong>
+      </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="profile-content">
+
+      <!-- Personal Information -->
+      <section class="profile-card">
+
+        <div class="card-header">
+          <div>
+            <h2>Personal Information</h2>
+            <p>Update your basic account information.</p>
+          </div>
+        </div>
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label>Full Name</label>
+
+            <input
+              type="text"
+              value="Sudais Ahmed"
+            />
+          </div>
+
+
+          <div class="form-group">
+            <label>Phone Number</label>
+
+            <input
+              type="tel"
+              value="+92 300 1234567"
+            />
+          </div>
+
+
+          <div class="form-group">
+            <label>Email Address</label>
+
+            <input
+              type="email"
+              value="sudais@example.com"
+            />
+          </div>
+
+
+          <div class="form-group">
+            <label>Account Role</label>
+
+            <input
+              type="text"
+              value="Customer"
+              disabled
+            />
+          </div>
+
+        </div>
+
+        <button class="save-btn">
+          Save Changes
+        </button>
+
+      </section>
+
+
+      <!-- Identity Verification -->
+      <section class="profile-card">
+
+        <div class="card-header">
+          <div>
+            <h2>Identity Verification</h2>
+            <p>
+              Your identity documents help keep our rental
+              community safe.
+            </p>
+          </div>
+
+          <span class="verified-badge">
+            ✓ Verified
+          </span>
+        </div>
+
+
+        <div class="verification-list">
+
+          <div class="verification-item">
+
+            <div class="verification-icon">
+              🪪
+            </div>
+
+            <div>
+              <strong>CNIC</strong>
+              <span>••••••••1234</span>
+            </div>
+
+            <span class="verified">
+              Verified
+            </span>
+
+          </div>
+
+
+          <div class="verification-item">
+
+            <div class="verification-icon">
+              🚘
+            </div>
+
+            <div>
+              <strong>Driving License</strong>
+              <span>License document submitted</span>
+            </div>
+
+            <span class="verified">
+              Verified
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="privacy-note">
+
+          🔐
+
+          <p>
+            Your identity documents are private and should only
+            be accessible to authorized verification processes.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      <!-- Security -->
+      <section class="profile-card">
+
+        <div class="card-header">
+          <div>
+            <h2>Security</h2>
+            <p>Protect your account with a strong password.</p>
+          </div>
+        </div>
+
+
+        <div class="security-row">
+
+          <div class="security-icon">
+            🔒
+          </div>
+
+          <div>
+            <strong>Password</strong>
+
+            <span>
+              Last changed recently
+            </span>
+          </div>
+
+          <button class="secondary-btn">
+            Change Password
+          </button>
+
+        </div>
+
+
+        <div class="security-row">
+
+          <div class="security-icon">
+            🛡️
+          </div>
+
+          <div>
+            <strong>Account Protection</strong>
+
+            <span>
+              Identity verification enabled
+            </span>
+          </div>
+
+          <span class="enabled">
+            Enabled
+          </span>
+
+        </div>
+
+      </section>
+
+
+      <!-- Danger Zone -->
+      <section class="profile-card danger-card">
+
+        <div>
+          <h2>Account</h2>
+
+          <p>
+            Logging out will end your current session.
+          </p>
+        </div>
+
+        <button class="logout-btn">
+          Logout
+        </button>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</section>

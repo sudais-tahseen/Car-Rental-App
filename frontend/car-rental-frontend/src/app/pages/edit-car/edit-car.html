@@ -1,0 +1,77 @@
+
+<section class="edit-car-container">
+
+  <h1>Edit Your Car</h1>
+  <p>Update your car information below.</p>
+
+  @if (loading) {
+    <p>Loading car details...</p>
+  }
+
+  @if (!loading) {
+    <form (ngSubmit)="updateCar()">
+
+      <label>Brand</label>
+      <input
+        type="text"
+        name="brand"
+        [(ngModel)]="car.brand"
+        required
+      >
+
+      <label>Model</label>
+      <input
+        type="text"
+        name="model"
+        [(ngModel)]="car.model"
+        required
+      >
+
+      <label>Year</label>
+      <input
+        type="number"
+        name="year"
+        [(ngModel)]="car.year"
+        required
+      >
+
+      <label>Price Per Day</label>
+      <input
+        type="number"
+        name="pricePerDay"
+        [(ngModel)]="car.pricePerDay"
+        required
+      >
+
+      <label>Location</label>
+      <input
+        type="text"
+        name="location"
+        [(ngModel)]="car.location"
+        required
+      >
+
+      <label>Description</label>
+      <textarea
+        name="description"
+        [(ngModel)]="car.description"
+      ></textarea>
+
+      <label>Status</label>
+      <select
+        name="status"
+        [(ngModel)]="car.status"
+      >
+        <option value="available">Available</option>
+        <option value="rented">Rented</option>
+        <option value="maintenance">Maintenance</option>
+      </select>
+
+      <button type="submit" [disabled]="saving">
+        {{ saving ? 'Updating...' : 'Update Car' }}
+      </button>
+
+    </form>
+  }
+
+</section>

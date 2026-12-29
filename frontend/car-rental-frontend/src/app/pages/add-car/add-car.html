@@ -1,0 +1,89 @@
+
+<section class="add-car-page">
+
+  <h2>Add Your Car</h2>
+  <p>Enter your car details and upload a photo.</p>
+
+  <form
+    #carForm
+    (submit)="addCar(carForm); $event.preventDefault()"
+  >
+
+    <label for="brand">Brand</label>
+    <input
+      type="text"
+      id="brand"
+      name="brand"
+      placeholder="e.g. Toyota"
+      required
+    >
+
+    <label for="model">Model</label>
+    <input
+      type="text"
+      id="model"
+      name="model"
+      placeholder="e.g. Corolla"
+      required
+    >
+
+    <label for="year">Year</label>
+    <input
+      type="number"
+      id="year"
+      name="year"
+      placeholder="e.g. 2024"
+      required
+    >
+
+    <label for="pricePerDay">Price Per Day</label>
+    <input
+      type="number"
+      id="pricePerDay"
+      name="pricePerDay"
+      placeholder="Enter daily price"
+      required
+    >
+
+    <label for="location">Location</label>
+    <input
+      type="text"
+      id="location"
+      name="location"
+      placeholder="Enter car location"
+      required
+    >
+
+    <label for="description">Description</label>
+    <textarea
+      id="description"
+      name="description"
+      placeholder="Describe your car"
+    ></textarea>
+
+    <label for="image">Car Image</label>
+    <input
+      type="file"
+      id="image"
+      accept="image/jpeg,image/png,image/webp"
+      (change)="onImageSelected($event)"
+    >
+
+    @if (imagePreview) {
+      <div class="image-preview">
+        <p>Image Preview</p>
+
+        <img
+          [src]="imagePreview"
+          alt="Selected car image"
+        >
+      </div>
+    }
+
+    <button type="submit">
+      Add Car
+    </button>
+
+  </form>
+
+</section>

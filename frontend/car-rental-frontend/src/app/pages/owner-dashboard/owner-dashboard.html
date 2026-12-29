@@ -1,0 +1,179 @@
+
+<section class="owner-dashboard">
+
+  <!-- Dashboard Header -->
+  <div class="dashboard-header">
+    <div>
+      <span class="welcome-label">OWNER PANEL</span>
+      <h1>My Dashboard</h1>
+      <p>Manage your vehicles and rental listings.</p>
+    </div>
+
+    <a routerLink="/add-car" class="add-car-btn">
+      <span>+</span> Add New Car
+    </a>
+  </div>
+
+  <!-- Dashboard Statistics -->
+  <div class="stats-grid">
+
+    <div class="stat-card">
+      <div class="stat-icon blue">🚗</div>
+      <div>
+        <p>Total Cars</p>
+        <h2>{{ cars.length }}</h2>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon green">✓</div>
+      <div>
+        <p>Available Cars</p>
+        <h2>
+          {{ cars.filter(car => car.status === 'available').length }}
+        </h2>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon orange">🔑</div>
+      <div>
+        <p>Rented Cars</p>
+        <h2>
+          {{ cars.filter(car => car.status === 'rented').length }}
+        </h2>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Cars Section -->
+  <div class="section-header">
+    <div>
+      <h2>My Vehicles</h2>
+      <p>View and manage your listed cars.</p>
+    </div>
+
+    <span class="cars-count">{{ cars.length }} Vehicles</span>
+  </div>
+
+  <!-- Loading -->
+  @if (loading) {
+    <div class="message-card">
+      <p>Loading your vehicles...</p>
+    </div>
+  }
+
+  <!-- Error -->
+  @if (!loading && errorMessage) {
+    <div class="message-card error-message">
+      <p>{{ errorMessage }}</p>
+      <button type="button" (click)="getMyCars()">
+        Try Again
+      </button>
+    </div>
+  }
+
+  <!-- Empty State -->
+  @if (!loading && !errorMessage && cars.length === 0) {
+    <div class="empty-state">
+      <div class="empty-icon">🚘</div>
+      <h3>No Cars Listed Yet</h3>
+      <p>Start earning by adding your first rental vehicle.</p>
+
+      <a routerLink="/add-car" class="add-car-btn">
+        + Add Your First Car
+      </a>
+    </div>
+  }
+
+  <!-- Cars Grid -->
+  @if (!loading && !errorMessage && cars.length > 0) {
+    <div class="cars-grid">
+
+      @for (car of cars; track car._id) {
+
+        <div class="car-card">
+
+          <!-- Car Image -->
+          <div class="car-image">
+
+            @if (car.imageUrl) {
+              <img
+                [src]="car.imageUrl"
+                [alt]="car.brand + ' ' + car.model"
+              >
+            } @else {
+              <div class="no-image">
+                <span>🚗</span>
+                <p>No image available</p>
+              </div>
+            }
+
+            <span
+              class="status-badge"
+              [class.available]="car.status === 'available'"
+              [class.rented]="car.status === 'rented'"
+              [class.maintenance]="car.status === 'maintenance'"
+            >
+              {{ car.status }}
+            </span>
+
+          </div>
+
+          <!-- Car Information -->
+          <div class="car-info">
+
+            <div class="car-title">
+              <div>
+                <h3>{{ car.brand }} {{ car.model }}</h3>
+                <p class="car-year">{{ car.year }} Model</p>
+              </div>
+            </div>
+
+            <div class="car-details">
+              <p>
+                <span>📍</span>
+                {{ car.location }}
+              </p>
+            </div>
+
+            <div class="card-footer">
+
+              <div class="car-price">
+                <strong>Rs. {{ car.pricePerDay }}</strong>
+                <span>/ day</span>
+              </div>
+
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="car-actions">
+
+              <a
+                [routerLink]="['/edit-car', car._id]"
+                class="edit-btn"
+              >
+                Edit Car
+              </a>
+
+              <button
+                type="button"
+                class="delete-btn"
+                (click)="deleteCar(car._id)"
+              >
+                Delete
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      }
+
+    </div>
+  }
+
+</section>

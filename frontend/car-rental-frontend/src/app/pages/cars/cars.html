@@ -1,0 +1,45 @@
+
+<section class="cars-page">
+  <div class="page-header">
+    <h1>Available Cars</h1>
+    <p>Find the perfect car for your next journey.</p>
+  </div>
+
+  @if (loading) {
+    <p class="message">Loading cars...</p>
+  } @else if (errorMessage) {
+    <p class="message error">{{ errorMessage }}</p>
+  } @else if (cars.length === 0) {
+    <p class="message">No cars are available right now.</p>
+  } @else {
+    <div class="cars-grid">
+      @for (car of cars; track car._id) {
+        <article class="car-card">
+          @if (car.imageUrl) {
+            <img
+              [src]="car.imageUrl"
+              [alt]="car.brand + ' ' + car.model"
+              class="car-image"
+            />
+          } @else {
+            <div class="car-placeholder">No image available</div>
+          }
+
+          <div class="car-info">
+            <h2>{{ car.brand }} {{ car.model }}</h2>
+            <p>Year: {{ car.year }}</p>
+            <p>Location: {{ car.location }}</p>
+            <p class="price">
+              Rs. {{ car.pricePerDay }} / day
+            </p>
+            <p>{{ car.description }}</p>
+
+            <a [routerLink]="['/cars', car._id]" class="details-link">
+              View Details
+            </a>
+          </div>
+        </article>
+      }
+    </div>
+  }
+</section>

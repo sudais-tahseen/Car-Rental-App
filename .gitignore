@@ -1,0 +1,9 @@
+﻿node_modules/
+.env
+.env.*
+!.env.example
+dist/
+.angular/
+coverage/
+backend/uploads/*
+.vscode/mcp.json

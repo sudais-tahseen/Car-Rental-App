@@ -1,0 +1,235 @@
+<section class="details-page">
+
+  <!-- Back -->
+  <a routerLink="/cars" class="back-link">
+    ← Back to Cars
+  </a>
+
+
+  <div class="details-container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="car-gallery">
+
+      <div class="main-image">
+
+        <span class="verified">
+          ✓ Verified Car
+        </span>
+
+        <img
+          src="assets/cars/corolla.jpg"
+          alt="Toyota Corolla"
+        />
+
+      </div>
+
+
+      <div class="thumbnail-row">
+
+        <img [src]="car?.imageUrl" [alt]="car?.brand">
+
+        <img [src]="car?.imageUrl" [alt]="car?.brand">
+
+       <img [src]="car?.imageUrl" [alt]="car?.brand">
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+
+    <div class="car-details">
+
+      <div class="car-heading">
+
+        <div>
+
+          <p class="category">
+            SEDAN
+          </p>
+
+          <h1>
+            Toyota Corolla
+          </h1>
+
+          <p class="location">
+            📍 Islamabad, Pakistan
+          </p>
+
+        </div>
+
+        <div class="rating">
+          ★ 4.8
+        </div>
+
+      </div>
+
+
+      <!-- Price -->
+
+      <div class="price-box">
+
+        <strong>
+          Rs. 5,000
+        </strong>
+
+        <span>
+          / day
+        </span>
+
+      </div>
+
+
+      <!-- Specifications -->
+
+      <div class="specifications">
+
+        <div class="spec">
+
+          <span class="icon">👤</span>
+
+          <div>
+            <small>Seats</small>
+            <strong>5 People</strong>
+          </div>
+
+        </div>
+
+
+        <div class="spec">
+
+          <span class="icon">⚙</span>
+
+          <div>
+            <small>Transmission</small>
+            <strong>Automatic</strong>
+          </div>
+
+        </div>
+
+
+        <div class="spec">
+
+          <span class="icon">⛽</span>
+
+          <div>
+            <small>Fuel</small>
+            <strong>Petrol</strong>
+          </div>
+
+        </div>
+
+
+        <div class="spec">
+
+          <span class="icon">❄</span>
+
+          <div>
+            <small>Air Conditioning</small>
+            <strong>Yes</strong>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- Owner -->
+
+      <div class="owner-box">
+
+        <div class="owner-avatar">
+          A
+        </div>
+
+        <div class="owner-info">
+
+          <small>CAR OWNER</small>
+
+          <strong>
+            Ahmed Khan
+          </strong>
+
+          <span>
+            ✓ Identity Verified
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <!-- Booking -->
+
+      <div class="booking-box">
+
+        <h2>
+          Book This Car
+        </h2>
+
+
+        <div class="date-fields">
+
+          <div>
+            <label>
+              Pickup Date
+            </label>
+
+            <input
+              type="date"
+            >
+          </div>
+
+
+          <div>
+            <label>
+              Return Date
+            </label>
+
+            <input
+              type="date"
+            >
+          </div>
+
+        </div>
+
+
+        <div class="booking-summary">
+
+          <div>
+            <span>Rental</span>
+            <strong>Rs. 5,000 × 1 day</strong>
+          </div>
+
+          <div>
+            <span>Service Fee</span>
+            <strong>Rs. 500</strong>
+          </div>
+
+          <hr>
+
+          <div class="total">
+            <span>Total</span>
+            <strong>Rs. 5,500</strong>
+          </div>
+
+        </div>
+
+
+        <button
+  type="button"
+  (click)="bookCar()"
+>
+  Book This Car
+</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

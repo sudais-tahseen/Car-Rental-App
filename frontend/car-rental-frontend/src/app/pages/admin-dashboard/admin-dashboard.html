@@ -1,0 +1,312 @@
+<div class="admin-page">
+
+  <!-- Header -->
+  <section class="admin-header">
+    <div>
+      <span class="eyebrow">ADMIN CONTROL CENTER</span>
+      <h1>Admin Dashboard</h1>
+      <p>Manage users, cars, bookings, and identity verification.</p>
+    </div>
+
+    <a routerLink="/" class="back-btn">
+      ← Back to Website
+    </a>
+  </section>
+
+
+  <!-- Stats -->
+  <section class="stats-grid">
+
+    <div class="stat-card">
+      <div class="stat-icon">👥</div>
+      <div>
+        <span>Total Users</span>
+        <h2>1,248</h2>
+        <small>+12% this month</small>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">🚗</div>
+      <div>
+        <span>Registered Cars</span>
+        <h2>386</h2>
+        <small>24 pending approval</small>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">📅</div>
+      <div>
+        <span>Total Bookings</span>
+        <h2>2,847</h2>
+        <small>+18% this month</small>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">💰</div>
+      <div>
+        <span>Total Revenue</span>
+        <h2>Rs. 8.4M</h2>
+        <small>+15% this month</small>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- Management Cards -->
+  <section class="management-section">
+
+    <div class="section-title">
+      <span>MANAGEMENT</span>
+      <h2>Platform Overview</h2>
+    </div>
+
+    <div class="management-grid">
+
+      <div class="management-card">
+        <div class="card-icon">👤</div>
+
+        <div class="card-content">
+          <h3>User Management</h3>
+          <p>Manage customers, owners, and account status.</p>
+
+          <div class="card-number">
+            <strong>1,248</strong>
+            <span>Users</span>
+          </div>
+
+          <button>Manage Users →</button>
+        </div>
+      </div>
+
+
+      <div class="management-card">
+        <div class="card-icon">🚘</div>
+
+        <div class="card-content">
+          <h3>Car Management</h3>
+          <p>Review registered cars and owner listings.</p>
+
+          <div class="card-number">
+            <strong>386</strong>
+            <span>Cars</span>
+          </div>
+
+          <button>Manage Cars →</button>
+        </div>
+      </div>
+
+
+      <div class="management-card">
+        <div class="card-icon">🪪</div>
+
+        <div class="card-content">
+          <h3>Identity Verification</h3>
+          <p>Review CNIC and driving license submissions.</p>
+
+          <div class="card-number warning">
+            <strong>18</strong>
+            <span>Pending</span>
+          </div>
+
+          <button>Review Documents →</button>
+        </div>
+      </div>
+
+
+      <div class="management-card">
+        <div class="card-icon">📋</div>
+
+        <div class="card-content">
+          <h3>Bookings</h3>
+          <p>Monitor all rental bookings and their status.</p>
+
+          <div class="card-number">
+            <strong>42</strong>
+            <span>Active</span>
+          </div>
+
+          <button>View Bookings →</button>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Verification + Recent Bookings -->
+  <section class="dashboard-grid">
+
+    <!-- Verification -->
+    <div class="dashboard-card">
+
+      <div class="card-header">
+        <div>
+          <span>REQUIRES ATTENTION</span>
+          <h2>Pending Verification</h2>
+        </div>
+
+        <strong class="count">18</strong>
+      </div>
+
+      <div class="verification-item">
+
+        <div class="user-avatar">
+          AK
+        </div>
+
+        <div class="verification-info">
+          <h3>Ahmed Khan</h3>
+          <p>CNIC + Driving License</p>
+        </div>
+
+        <span class="pending">Pending</span>
+
+        <button class="review-btn">
+          Review
+        </button>
+
+      </div>
+
+
+      <div class="verification-item">
+
+        <div class="user-avatar">
+          MS
+        </div>
+
+        <div class="verification-info">
+          <h3>Muhammad Saad</h3>
+          <p>CNIC Verification</p>
+        </div>
+
+        <span class="pending">Pending</span>
+
+        <button class="review-btn">
+          Review
+        </button>
+
+      </div>
+
+
+      <div class="verification-item">
+
+        <div class="user-avatar">
+          FA
+        </div>
+
+        <div class="verification-info">
+          <h3>Fatima Ali</h3>
+          <p>Driving License</p>
+        </div>
+
+        <span class="pending">Pending</span>
+
+        <button class="review-btn">
+          Review
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- Recent Bookings -->
+    <div class="dashboard-card">
+
+      <div class="card-header">
+        <div>
+          <span>RECENT ACTIVITY</span>
+          <h2>Recent Bookings</h2>
+        </div>
+
+        <button class="view-all">
+          View All
+        </button>
+      </div>
+
+
+      <div class="booking-item">
+
+        <div class="car-mini">
+          🚗
+        </div>
+
+        <div class="booking-info">
+          <h3>Toyota Corolla</h3>
+          <p>Ahmed Khan • 12 Oct</p>
+        </div>
+
+        <span class="confirmed">
+          Confirmed
+        </span>
+
+      </div>
+
+
+      <div class="booking-item">
+
+        <div class="car-mini">
+          🚙
+        </div>
+
+        <div class="booking-info">
+          <h3>Honda Civic</h3>
+          <p>Bilal Ahmed • 13 Oct</p>
+        </div>
+
+        <span class="active">
+          Active
+        </span>
+
+      </div>
+
+
+      <div class="booking-item">
+
+        <div class="car-mini">
+          🚘
+        </div>
+
+        <div class="booking-info">
+          <h3>Toyota Fortuner</h3>
+          <p>Usman Khan • 14 Oct</p>
+        </div>
+
+        <span class="pending">
+          Pending
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Security -->
+  <section class="security-banner">
+
+    <div class="security-icon">
+      🔐
+    </div>
+
+    <div>
+      <h3>Platform Security</h3>
+      <p>
+        Identity documents and sensitive customer information
+        should only be accessible to authorized administrators.
+      </p>
+    </div>
+
+    <span class="secure-status">
+      ● Secure
+    </span>
+
+  </section>
+
+</div>

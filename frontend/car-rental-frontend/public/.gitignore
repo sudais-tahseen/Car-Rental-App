@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Angular build files
+dist/
+.angular/
+coverage/
+
+# Uploaded runtime files
+backend/uploads/*
+
+# Local editor configuration that may contain secrets
+.vscode/mcp.json
